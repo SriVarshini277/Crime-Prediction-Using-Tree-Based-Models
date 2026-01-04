@@ -7,9 +7,13 @@ This project explores two tree-based machine learning approaches to understand a
 - **Random Forest**: An ensemble of 500 trees for improved predictive accuracy
 
 Project Structure
+
 ├── crime_analysis.R      # Main R script with regression tree and random forest models
+
 ├── uscrime.txt          # Dataset with crime statistics for 47 US jurisdictions
+
 ├── writeup.pdf          # Detailed analysis and results documentation
+
 └── README.md            # Project documentation
 
 ## Dataset
